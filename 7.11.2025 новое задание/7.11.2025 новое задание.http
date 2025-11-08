@@ -1,0 +1,6 @@
+@_7._11._2025_новое_задание_HostAddress = http://localhost:5200
+
+GET {{_7._11._2025_новое_задание_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
